@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Message content compatibility",
+    "description": "Independent routes for OpenAI Chat Completions gateways. Skips content-free messages on the wire and keeps empty tool results paired with placeholders, without editing history. Select a compatibility route after installation. Configure endpoint, models and credentials for other gateways. Does not fix every HTTP 400."
+  }
+}

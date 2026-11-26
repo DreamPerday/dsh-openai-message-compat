@@ -1,0 +1,33 @@
+{
+  "name": "dsh-openai-message-compat",
+  "version": "1.0.1",
+  "description": "Portable OpenAI Chat Completions empty-message compatibility routes for DeepSeek Harness.",
+  "type": "module",
+  "license": "MIT",
+  "main": "./dist/index.js",
+  "exports": {
+    ".": "./dist/index.js",
+    "./normalize": "./src/normalize.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["dist/index.js", "src", "tests/normalize.test.mjs", "cordis.patch.yml", "locale", "icon.svg", "README.md", "RELEASE_NOTES.md", "LICENSE", "NOTICE.md", "UPSTREAM.json"],
+  "scripts": {
+    "build": "esbuild src/index.js --bundle --platform=node --format=esm --target=es2022 --packages=external --outfile=dist/index.js",
+    "test": "node --test tests/normalize.test.mjs"
+  },
+  "devDependencies": {"esbuild": "0.25.12"},
+  "engines": {"dsh": ">=0.2.2-rc.5 <0.2.3"},
+  "peerDependencies": {
+    "@deepseek-ai/dsh-launch-environment": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-llm": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-util-values": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-timeout": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-brand": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-attachment": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-credentials": "0.2.2-rc.5",
+    "@deepseek-ai/schemastery": "~3.19.0"
+  },
+  "dependencies": {"@earendil-works/pi-ai": "1.3.0"},
+  "dsh": {"bundle": {"patch": "./cordis.patch.yml"}}
+}
