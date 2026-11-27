@@ -7,7 +7,7 @@
             displayName: OpenDesign（空消息兼容）
             api: openai-completions
             baseURL: https://amr-link.open-design.ai/v1
-            apiKeyEnv: OPENAI_MESSAGE_COMPAT_API_KEY
+            apiKeyEnv: CC_SWITCH_DSH_OPENDESIGN
             models:
               - id: deepseek-v4.1-flash
                 name: deepseek-v4.1-flash

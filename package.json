@@ -1,6 +1,6 @@
 {
   "name": "dsh-openai-message-compat",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Portable OpenAI Chat Completions empty-message compatibility routes for DeepSeek Harness.",
   "type": "module",
   "license": "MIT",

@@ -19,7 +19,7 @@
 1. 推荐在 DSH 对话中让助手使用 `plugin_manager` 安装下载的 `.tgz` 文件（action 为 install_bundle，target 为安装包的绝对路径）。也可使用支持包路径的插件安装入口。若只能安装本地目录，解压源码 ZIP 后，先在该目录执行 `pnpm install --prod --ignore-scripts`，再选择包含本包 [package.json](<package.json>) 的目录；**不能把尚未安装依赖的源码目录直接链接安装**。目录方式需要可用的 Node.js/pnpm，推荐优先使用 `.tgz` 方式。
 2. 安装器可能要求批准间接依赖的安装脚本。本次验证遇到 `@google/genai@2.21.0` 和 `protobufjs@7.6.6`；先核对安装器实际列出的包和版本，由你明确决定是否批准，不要绕过安全提示。该批准只属于当前机器/profile，不随安装包转移。若插件管理器提示重启，请完全退出并重开 DSH。
 3. 打开模型/来源设置，找到 **OpenDesign（空消息兼容）**。默认 API 地址为 `https://amr-link.open-design.ai/v1`，模型 `deepseek-v4.1-flash`。
-4. 填入**你自己的**密钥，或将 apiKeyEnv 改为已有凭据引用；默认引用名是 `OPENAI_MESSAGE_COMPAT_API_KEY`。安装包没有密钥，不能替你获取账号权限。
+4. 默认引用 `CC_SWITCH_DSH_OPENDESIGN`，与使用该引用的原 OpenDesign 来源共用凭据；凭据服务更新同一引用后，兼容来源下一次请求会读取更新值。若你的原来源使用其他凭据引用，请将兼容来源的 apiKeyEnv 设置为与原来源完全相同；仅在 CC Switch 修改 Key 并不保证 DSH 的凭据已同步，须确认原来源实际能使用新 Key。安装包不包含密钥。
 5. 回到出错会话，在模型选择器里选择 **OpenDesign（空消息兼容）** 下的模型。原来的 `opendesign` 来源不受影响，也不会自动被替换。
 6. 在输入框中发送非空文字继续工作。先用普通消息确认可用，再继续重要任务。
 
