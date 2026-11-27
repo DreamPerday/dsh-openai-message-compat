@@ -1,0 +1,11 @@
+import {createRequire} from 'node:module';
+import {pathToFileURL} from 'node:url';
+const own=createRequire(import.meta.url);
+const fromLlm=createRequire(own.resolve('@deepseek-ai/dsh-llm'));
+const {Context}=await import(pathToFileURL(fromLlm.resolve('@deepseek-ai/cordis')));
+const {default:LlmRuntime}=await import(pathToFileURL(own.resolve('@deepseek-ai/dsh-llm')));
+const ctx=new Context();
+const fiber=ctx.plugin(LlmRuntime);
+await fiber;
+console.log(JSON.stringify({registered:!!ctx.get('llm'),providers:ctx.get('llm')?.listProviders()}));
+await fiber.dispose();

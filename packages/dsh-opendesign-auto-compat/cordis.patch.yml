@@ -1,0 +1,11 @@
+- id: llm-pi-ai
+  isolate:
+    llm: opendesign-auto-source
+- insert:
+    - id: opendesign-auto-source-llm
+      name: '@deepseek-ai/dsh-llm'
+      isolate:
+        llm: opendesign-auto-source
+    - id: opendesign-auto-compat
+      name: dsh-opendesign-auto-compat
+      config: {}

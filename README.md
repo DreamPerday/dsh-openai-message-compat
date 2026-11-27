@@ -1,5 +1,7 @@
 # 消息内容兼容 / Message content compatibility
 
+**OpenDesign 自动兼容**：现有 `llm-pi-ai` 来源中指向 OpenDesign 的来源可使用独立的[自动兼容包](packages/dsh-opendesign-auto-compat/README.md)，无需切换来源。下文介绍原有的独立兼容来源插件。
+
 适用于 **DSH 的 OpenAI Chat Completions 兼容模型来源**。默认提供 `OpenDesign（空消息兼容）` 示例，可配置为其他网关。它不是只修某一台电脑、某个会话或某个消息索引的脚本。
 
 ## 能解决什么

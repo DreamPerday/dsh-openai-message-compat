@@ -1,0 +1,72 @@
+{
+  "package": "@deepseek-ai/dsh-llm-pi-ai",
+  "version": "0.2.2-rc.5",
+  "license": "MIT",
+  "source": "https://github.com/deepseek-ai/deepseek-harness/tree/main/packages/llm/llm-pi-ai",
+  "files": [
+    {
+      "path": "adapter.ts",
+      "sha256": "70f877e8c4fa4243038c3e793379e1aa0717d9d8dcf59363b56eed2d248511f8"
+    },
+    {
+      "path": "auth.ts",
+      "sha256": "50fbdd55f60a95bdc256edfbc2686a3d96e108b3b9d4a441c9649a2870ef9fee"
+    },
+    {
+      "path": "catalog.ts",
+      "sha256": "2acfd765ca51ee4feb8a28ab56fc740bf329d4bf53c7fc66885a3243bff799b6"
+    },
+    {
+      "path": "config.ts",
+      "sha256": "7f28b27ad8833639c1506bee00d4917f68cdae6b1277c17d5135164a205c3af9"
+    },
+    {
+      "path": "context.ts",
+      "sha256": "54ff0a40f36ea01cc40149e921703e7a221ee503fc6493459c737b4760516d7f"
+    },
+    {
+      "path": "discovery.ts",
+      "sha256": "341438638bfb91336e9ff5eda9d5934957750b7fa00ff49d2cf0bee517fe5c3a"
+    },
+    {
+      "path": "index.ts",
+      "sha256": "5fed9aaa84810ade2975faaf756661361e5fd45d302705a14cff8520169bb258"
+    },
+    {
+      "path": "login.ts",
+      "sha256": "b5c265c92e4a86ff39abfb497107a2a00a030ed24964f4faf071116eb2292f8b"
+    },
+    {
+      "path": "models.ts",
+      "sha256": "5371f5f8e82cc7c70943bb09e0aba1d261df2a76408e45d56651705382b908b9"
+    },
+    {
+      "path": "prefix-binding.ts",
+      "sha256": "9ab70fc968a65f902154b6a2dd31453e2277d0c57722316c817050009a85883e"
+    },
+    {
+      "path": "provider-data.generated.ts",
+      "sha256": "0367232be724fb84adeba0bcbaebae923dbdb23034e9a9d1da94c2e24cd11323"
+    },
+    {
+      "path": "provider-data.ts",
+      "sha256": "2baee1f97bb5bf66d702d8efc6fdd68d90c6f11206b3aadef6584525510e7ec3"
+    },
+    {
+      "path": "provider.ts",
+      "sha256": "d8499ec0e8e6195c29dec38518cacdab9626a6c8d188f07fca30867ac88e978f"
+    },
+    {
+      "path": "replay.ts",
+      "sha256": "d181b1f4cb2725dcc5b83436e3b66a959d28002a076b26d68d02865d1b3f9cbf"
+    },
+    {
+      "path": "stream.ts",
+      "sha256": "a835a110ad769a2208e42224cbbd6d6239adb39508718f011ea0ad602bf035c5"
+    },
+    {
+      "path": "types.ts",
+      "sha256": "4872e0b11250d1d50c78f573bd3fd77c701b1e3796e4b814490fb321e7d27f32"
+    }
+  ]
+}

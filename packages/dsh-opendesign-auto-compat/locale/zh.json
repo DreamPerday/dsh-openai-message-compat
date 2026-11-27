@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "OpenDesign 自动消息兼容",
+    "description": "为内置 pi-ai 适配器中指向 OpenDesign 的 Chat Completions 来源自动处理空消息，保留原来源配置和凭据。安装后无需切换来源。其他适配器不受覆盖。"
+  }
+}

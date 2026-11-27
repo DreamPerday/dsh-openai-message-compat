@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "OpenDesign automatic message compatibility",
+    "description": "Repairs empty messages automatically for OpenDesign Chat Completions routes owned by the built-in pi-ai adapter. Preserves provider configuration and credentials. Other adapter families are not covered."
+  }
+}
